@@ -16,6 +16,10 @@ Scroll through until you find the line below
 
 The # makes the line a comment, so remove the # to activate the line.
 Pressing Ctrl-O will write out the changes and Ctrl-X will leave the editor
+
+add this line below:
+
+dtoverlay=googlevoicehat-souncard
  
 Next we need to add into the modules file the reference for the SOC chip on the Raspberry Pi 3 the handles the I2S
 so execute
