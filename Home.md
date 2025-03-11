@@ -24,3 +24,6 @@ sudo nano /etc/modules
 
 Now add on it own line the following
 snd-bcm2835
+
+reboot the rasp pi:
+sudo reboot
