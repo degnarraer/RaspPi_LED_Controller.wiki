@@ -6,6 +6,11 @@ Welcome to the RaspPi_LED_Controller wiki!
 * sudo apt-get install cmake
 * sudo apt-get install nginx
 
+# Starting the web server
+* sudo systemctl start nginx
+* sudo systemctl enable nginx
+
+
 # Enabling i2s Microphone:
 run the command
 sudo nano /boot/firmware/config.txt
