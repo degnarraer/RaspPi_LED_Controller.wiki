@@ -10,7 +10,6 @@ Welcome to the RaspPi_LED_Controller wiki!
 
 # Things to install using npm:
 * npm install --save-dev typescript
-* npm install @mui/material @emotion/react @emotion/styled
 * npm install antd
 * npm install chart.js react-chartjs-2
 
