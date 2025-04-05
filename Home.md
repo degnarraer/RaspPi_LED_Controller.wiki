@@ -5,6 +5,12 @@ Welcome to the RaspPi_LED_Controller wiki!
 * sudo apt-get install libasound2-dev
 * sudo apt-get install cmake
 * sudo apt-get install nginx
+* sudo apt-get install npm
+* sudo apt-get install nodejs
+
+# Things to install using npm:
+* npm install --save-dev typescript
+* npm install @shoelace-style/shoelace
 
 # Starting the web server
 * sudo systemctl start nginx
