@@ -12,6 +12,7 @@ Welcome to the RaspPi_LED_Controller wiki!
 * npm install --save-dev typescript
 * npm install antd
 * npm install chart.js react-chartjs-2
+* npm install react react-dom
 
 # Starting the web server
 * sudo systemctl start nginx
