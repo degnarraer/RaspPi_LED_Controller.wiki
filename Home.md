@@ -27,7 +27,7 @@ sudo nano /boot/firmware/config.txt
 Make these changes:
 1. Uncomment: #dtparam=i2s=on
 1. Comment out: dtparam=audio=on
-1. add this line: dtoverlay=googlevoicehat-souncard
+1. add this line: dtoverlay=googlevoicehat-soundcard
  
 Next we need to add into the modules file the reference for the SOC chip on the Raspberry Pi 3 the handles the I2S
 so execute
