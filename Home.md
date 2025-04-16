@@ -1,7 +1,7 @@
 Welcome to the RaspPi_LED_Controller wiki!
 
 
-# **Step 1:** Things to install onto rasp pi for this code to run
+#Step 1: Things to install onto rasp pi for this code to run
 **Instructions: **Run each of these commands to install required components:
 * sudo apt install git
 * sudo apt-get install libasound2-dev
@@ -9,7 +9,7 @@ Welcome to the RaspPi_LED_Controller wiki!
 * sudo apt-get install npm
 * sudo apt-get install nodejs
 
-# **Step 2:**Things to install using npm:
+#Step 2:Things to install using npm:
 **Instructions: **Run each of these commands to install required components:
 * npm install --save-dev typescript
 * npm install antd
@@ -22,7 +22,7 @@ Welcome to the RaspPi_LED_Controller wiki!
 * sudo systemctl enable nginx
 
 
-# **Step 4:** Enabling i2s Microphone:
+#Step 4: Enabling i2s Microphone:
 * run the command
    * Navigate to /boot/firmware/
    * run command sudo nano /boot/firmware/config.txt
