@@ -4,7 +4,6 @@ Welcome to the RaspPi_LED_Controller wiki!
 # Things to install onto rasp pi for this code to run:
 * sudo apt install git
 * sudo apt-get install libasound2-dev
-* sudo apt-get install cmake
 * sudo apt-get install nginx
 * sudo apt-get install npm
 * sudo apt-get install nodejs
