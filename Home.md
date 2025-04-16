@@ -2,7 +2,7 @@ Welcome to the RaspPi_LED_Controller wiki!
 
 
 # **Step 1:** Things to install onto rasp pi for this code to run
-**Instructions: **Run each of these commands to install required components:
+**Instructions:** Run each of these commands to install required components:
 * sudo apt install git
 * sudo apt-get install libasound2-dev
 * sudo apt-get install nginx
@@ -10,19 +10,19 @@ Welcome to the RaspPi_LED_Controller wiki!
 * sudo apt-get install nodejs
 
 # **Step 2:** Things to install using npm:
-**Instructions: **Run each of these commands to install required components:
+**Instructions:** Run each of these commands to install required components:
 * npm install --save-dev typescript
 * npm install antd
 * npm install chart.js react-chartjs-2
 * npm install react react-dom
 
 # **Step 3:** Starting the web server
-**Instructions: **Run each of these commands to configure the web server to run at startup:
+**Instructions:** Run each of these commands to configure the web server to run at startup:
 * sudo systemctl start nginx
 * sudo systemctl enable nginx
 
 
-#Step 4: Enabling i2s Microphone:
+# Step 4: Enabling i2s Microphone:
 * run the command
    * Navigate to /boot/firmware/
    * run command sudo nano /boot/firmware/config.txt
