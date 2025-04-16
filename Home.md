@@ -15,6 +15,8 @@ Welcome to the RaspPi_LED_Controller wiki!
 * npm install antd
 * npm install chart.js react-chartjs-2
 * npm install react react-dom
+* npm install --save-dev @vitejs/plugin-react
+
 
 # **Step 3:** Starting the web server
 **Instructions:** Run each of these commands to configure the web server to run at startup:
