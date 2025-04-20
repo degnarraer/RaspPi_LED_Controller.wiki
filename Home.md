@@ -16,6 +16,7 @@ Welcome to the RaspPi_LED_Controller wiki!
 * npm install chart.js react-chartjs-2
 * npm install react react-dom
 * npm install --save-dev @vitejs/plugin-react
+8 npm install --save-dev @types/node
 
 
 # **Step 3:** Starting the web server
