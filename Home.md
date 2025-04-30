@@ -14,13 +14,6 @@ Welcome to the RaspPi_LED_Controller wiki!
   * npm install --save-dev @vitejs/plugin-react
   * npm install --save-dev @types/node
 
-## Setup Cross Compile on Linux PC to Have Rasp Pi Root File System: mkdir -p ~/raspi-sysroot
-**NOTE** This should be done after installing all of the required software onto the Rasp Pi. You can also do this regularly if you update any packages on the PI.
-* On your Linux VM (your dev machine), run:
-   * mkdir -p ~/raspi-sysroot
-   * .rsync -avz --delete --safe-links [USER]@[RASP PI IP ADDRESS]:/ ~/raspi-sysroot/ --exclude /proc --exclude /dev --exclude /sys --exclude /tmp --exclude /run --exclude /mnt --exclude /media --exclude /lost+found
-
-
 # Setting up the Rasp Pi
 ## **Step 1:** Things to install onto rasp pi for this code to run
 **Instructions:** Run each of these commands to install required components:
@@ -47,4 +40,12 @@ Welcome to the RaspPi_LED_Controller wiki!
       * snd-bcm2835
    * reboot the rasp pi:
       * sudo reboot
+
+# This doesn't work:
+## Setup Cross Compile on Linux PC to Have Rasp Pi Root File System: mkdir -p ~/raspi-sysroot
+**NOTE** This should be done after installing all of the required software onto the Rasp Pi. You can also do this regularly if you update any packages on the PI.
+* On your Linux VM (your dev machine), run:
+   * mkdir -p ~/raspi-sysroot
+   * .rsync -avz --delete --safe-links [USER]@[RASP PI IP ADDRESS]:/ ~/raspi-sysroot/ --exclude /proc --exclude /dev --exclude /sys --exclude /tmp --exclude /run --exclude /mnt --exclude /media --exclude /lost+found
+
 
