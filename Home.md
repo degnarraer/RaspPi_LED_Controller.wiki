@@ -2,17 +2,17 @@ Welcome to the RaspPi_LED_Controller wiki!
 
 # Setting up a Linux Machine
 ## **Step 1:** Things to install onto a linux machine or virtual machine to cross platform develop for pi:
-**Instruction:** Run each of these commands to install required components
-* sudo apt install git
-* sudo apt-get install npm
-* sudo apt-get install nodejs
-**Instructions:** Run each of these commands to install required components:
-* npm install --save-dev typescript
-* npm install antd
-* npm install chart.js react-chartjs-2
-* npm install react react-dom
-* npm install --save-dev @vitejs/plugin-react
-* npm install --save-dev @types/node
+* **Instruction:** Run each of these commands to install required components
+  * sudo apt install git
+  * sudo apt-get install npm
+  * sudo apt-get install nodejs
+* **Instructions:** Run each of these commands to install required components:
+  * npm install --save-dev typescript
+  * npm install antd
+  * npm install chart.js react-chartjs-2
+  * npm install react react-dom
+  * npm install --save-dev @vitejs/plugin-react
+  * npm install --save-dev @types/node
 
 ## Setup Cross Compile on Linux PC to Have Rasp Pi Root File System: mkdir -p ~/raspi-sysroot
 **NOTE** This should be done after installing all of the required software onto the Rasp Pi. You can also do this regularly if you update any packages on the PI.
