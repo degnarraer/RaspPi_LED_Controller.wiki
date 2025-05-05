@@ -6,6 +6,7 @@ Welcome to the RaspPi_LED_Controller wiki!
   * sudo apt install git
   * sudo apt-get install npm
   * sudo apt-get install nodejs
+  * sudo apt-get install libboost-all-dev
 * **Instructions:** Run each of these commands to install required components:
   * npm install --save-dev typescript
   * npm install antd
