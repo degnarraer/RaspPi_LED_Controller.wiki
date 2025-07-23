@@ -15,6 +15,7 @@ Welcome to the RaspPi_LED_Controller wiki!
   * npm install react react-dom
   * npm install --save-dev @vitejs/plugin-react
   * npm install --save-dev @types/node
+  * npm install -D vite-plugin-svgr
 
 # Setting up the Rasp Pi
 ## **Step 1:** Things to install onto rasp pi for this code to run
